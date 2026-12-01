@@ -1,10 +1,28 @@
 # IDN 小思思娘 · 角色素材
 
-小思思娘是 IDN 的智能体角色。她接到求助后，会召集不同的模型伙伴一起完成任务。这里提供她的角色三视图、可摆姿的 3D 模型，以及挂在她腰间的粉耳兔子玩偶。
+小思思娘是 IDN 的智能体角色。她接到求助后，会召集不同的模型伙伴一起完成任务。
+
+## 四耳版角色三视图
+
+![四耳版小思思娘的正面、左侧面和背面全身设定](images/xiaosisi-niang/turnaround.png)
+
+[完整三视图](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/turnaround.png) · [正面](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/front.png) · [左侧面](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/left-profile.png) · [背面](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/back.png)
+
+小思思娘头上有两对樱粉色软耳。上面一对稍大，耳尖向外轻折。下面一对从鬓发间探出，她自己的左侧小耳挂着梅粉水滴。腰间的白色神兽玩偶也有四只耳朵。
+
+三视图为 1536 × 1024 像素，单视图均为 512 × 1024 像素。四张 PNG 均使用透明背景。
+
+### 头部近景
+
+![四耳版小思思娘头部近景，粉色呆毛向上回卷，左侧小耳佩戴水滴挂坠](images/xiaosisi-niang/portrait.png)
+
+呆毛从发旋向右上方翘起，发梢向内回勾。花形发夹上的圆珍珠垂在鬓边，位置略低于耳坠。[下载近景原图](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/portrait.png)
+
+## 早期设定的 3D 模型
+
+以下模型与转台对应[早期角色三视图](https://github.com/1622359590/idn-assets/blob/447d29e/images/xiaosisi-niang/turnaround.png)。四耳造型当前提供上方的 2D 设定图。
 
 ![小思思娘模型正面、背面和独立兔子玩偶的渲染预览](models/xiaosisi-niang/preview.webp)
-
-## 下载 3D 模型
 
 | 文件 | 适合怎样使用 |
 | --- | --- |
@@ -15,18 +33,6 @@
 
 人物使用一套 18 骨的基础骨架。在 Blender 中选择 `Xiaosisi • pose rig` 并进入姿态模式，即可调整头、手臂、腿和脚。`plush` 骨骼控制腰间布偶，`Rabbit plush` 是可单独选择的网格。五官使用绘制贴图，这一版适合全身摆姿和转台展示。
 
-## 角色三视图
-
-![小思思娘正面、左侧面和背面全身设定，三幅等高排列](images/xiaosisi-niang/turnaround.png)
-
-[完整三视图](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/turnaround.png) · [正面](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/front.png) · [左侧面](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/left-profile.png) · [背面](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/back.png)
-
-整图为 1536 × 1024 像素。三张单视图均为 512 × 1024 像素，使用透明背景，保留发梢、飘带和鞋跟。
-
-- **发夹**　两枚珠光花瓣和一颗垂珠别在角色自己的左侧。正面看在画面右边，背面看在画面左边。
-- **衣装**　珍珠白立领短袄用玫色盘扣收拢，胸前保留素色衣料。深梅色百褶裙与飘带的下摆都有金色波纹。
-- **兔子**　小白兔挂在左腰结下，粉色长耳和脸颊两侧的小花瓣沿用了 IDN 原兔子形象的特征。
-
 ## 许可与署名
 
 本库的角色设定图、Blender 源文件、GLB 模型及预览由 IDN（GitHub 账号 `1622359590`）以 **CC BY 4.0** 发布。可以转载、修改和商用。公开使用时请注明作者、附上来源和许可链接，并说明所做的修改。[许可说明](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) · [许可全文](LICENSE)
@@ -35,4 +41,4 @@
 
 ## 制作来源
 
-设定图以 IDN 为《倒海·一条求助》创作的小思思娘形象和原兔子形象为依据，使用 AI 辅助绘制。模型在 Blender 中按设定图构建，脸部和头发使用多角度角色绘图制作贴图。素材库的编排参考了 [xiaoweigen 的鲸鱼娘设定图库](https://github.com/xiaoweigen/deepseek-dafeiyu-assets)。
+设定图以 IDN 为《倒海·一条求助》创作的小思思娘形象和原兔子形象为依据，使用 AI 辅助绘制。现有模型在 Blender 中按早期设定图构建，脸部和头发使用多角度角色绘图制作贴图。素材库的编排参考了 [xiaoweigen 的鲸鱼娘设定图库](https://github.com/xiaoweigen/deepseek-dafeiyu-assets)。
