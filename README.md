@@ -18,9 +18,23 @@
 
 呆毛从发旋向右上方翘起，发梢向内回勾。花形发夹上的圆珍珠垂在鬓边，位置略低于耳坠。[下载近景原图](https://raw.githubusercontent.com/1622359590/idn-assets/main/images/xiaosisi-niang/portrait.png)
 
+## 四耳版 3D 模型
+
+![四耳版小思思娘模型的正面、侧面和后侧面渲染](models/xiaosisi-four-ears/views.webp)
+
+脸颊在嘴角两侧保留弧度，下巴短而圆。上方一对软耳的耳尖向外折，下方的小耳贴在鬓发旁。左侧小耳戴梅粉水滴，鬓边花夹垂一颗圆珍珠。发梢分束向内卷起，转到侧面可看到耳窝的厚度和独立的挂扣。[头部渲染近景](models/xiaosisi-four-ears/portrait.webp) · [360° 转台视频](models/xiaosisi-four-ears/turntable.mp4)
+
+| 下载 | 内容 |
+| --- | --- |
+| [小思思娘 · Blender 源文件](https://raw.githubusercontent.com/1622359590/idn-assets/main/models/xiaosisi-four-ears/xiaosisi-four-ears.blend) | Blender 4.5 LTS，含分组网格、已打包的贴图、相机和棚拍灯光。 |
+| [小思思娘 · GLB](https://raw.githubusercontent.com/1622359590/idn-assets/main/models/xiaosisi-four-ears/xiaosisi-four-ears.glb) | 含 18 骨摆姿骨架、腰间玩偶和内嵌贴图。 |
+| [四耳神兽玩偶 · 独立 GLB](https://raw.githubusercontent.com/1622359590/idn-assets/main/models/xiaosisi-four-ears/four-ear-plush.glb) | 高约 14.6 厘米，原点在脚底。 |
+
+在 Blender 的大纲视图中选中 `Xiaosisi • pose rig`，进入姿态模式即可转头、抬手或屈膝。`plush` 骨骼可以单独调整腰间玩偶。眼睛和睫毛是独立于脸部的网格，面部采用固定微笑表情。
+
 ## 早期设定的 3D 模型
 
-以下模型与转台对应[早期角色三视图](https://github.com/1622359590/idn-assets/blob/447d29e/images/xiaosisi-niang/turnaround.png)。四耳造型当前提供上方的 2D 设定图。
+以下模型与转台对应[早期角色三视图](https://github.com/1622359590/idn-assets/blob/447d29e/images/xiaosisi-niang/turnaround.png)。
 
 ![小思思娘模型正面、背面和独立兔子玩偶的渲染预览](models/xiaosisi-niang/preview.webp)
 
@@ -41,4 +55,4 @@
 
 ## 制作来源
 
-设定图以 IDN 为《倒海·一条求助》创作的小思思娘形象和原兔子形象为依据，使用 AI 辅助绘制。现有模型在 Blender 中按早期设定图构建，脸部和头发使用多角度角色绘图制作贴图。素材库的编排参考了 [xiaoweigen 的鲸鱼娘设定图库](https://github.com/xiaoweigen/deepseek-dafeiyu-assets)。
+设定图以 IDN 为《倒海·一条求助》创作的小思思娘形象和原兔子形象为依据，使用 AI 辅助绘制。四耳模型根据本库的三视图和头部近景在 Blender 中制作。耳部绒色、发束笔触和虹膜细节取自同一套角色绘图。素材库的编排参考了 [xiaoweigen 的鲸鱼娘设定图库](https://github.com/xiaoweigen/deepseek-dafeiyu-assets)。
